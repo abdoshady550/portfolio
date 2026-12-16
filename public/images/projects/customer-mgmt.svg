@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" fill="none">
+  <rect width="900" height="420" fill="#080D18"/>
+  <g opacity="0.1" stroke="#818CF8" stroke-width="1">
+    <path d="M0 105 H900 M0 210 H900 M0 315 H900 M225 0 V420 M450 0 V420 M675 0 V420"/>
+  </g>
+  <rect x="34" y="28" width="295" height="28" rx="14" fill="#0E1525" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="52" y="46" fill="#818CF8" font-family="monospace" font-size="11" font-weight="700">.NET 9 ASPIRE · MULTI-TENANT SAAS</text>
+
+  <rect x="44" y="102" width="248" height="210" rx="14" fill="#111A2E" stroke="#38BDF8" stroke-width="1.5"/>
+  <text x="64" y="134" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">GATEWAY &amp; IDENTITY</text>
+  <text x="64" y="164" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">YARP + OpenIddict</text>
+  <text x="64" y="196" fill="#94A3B8" font-family="monospace" font-size="11">• OAuth2 / OIDC Introspection</text>
+  <text x="64" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• Per-Tenant DB Isolation</text>
+  <text x="64" y="244" fill="#94A3B8" font-family="monospace" font-size="11">• RBAC (Admin / User)</text>
+  <text x="64" y="268" fill="#94A3B8" font-family="monospace" font-size="11">• Localization (EN / AR)</text>
+
+  <rect x="326" y="102" width="248" height="210" rx="14" fill="#111A2E" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="346" y="134" fill="#818CF8" font-family="monospace" font-size="11" font-weight="700">API PROTOCOLS &amp; CQRS</text>
+  <text x="346" y="164" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Wolverine + Multi-API</text>
+  <text x="346" y="196" fill="#94A3B8" font-family="monospace" font-size="11">• REST + OData Queries</text>
+  <text x="346" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• GraphQL (HotChocolate)</text>
+  <text x="346" y="244" fill="#94A3B8" font-family="monospace" font-size="11">• gRPC Inter-Service</text>
+  <text x="346" y="268" fill="#94A3B8" font-family="monospace" font-size="11">• SignalR + QuestPDF</text>
+
+  <rect x="608" y="102" width="248" height="210" rx="14" fill="#111A2E" stroke="#10B981" stroke-width="1.5"/>
+  <text x="628" y="134" fill="#10B981" font-family="monospace" font-size="11" font-weight="700">DATA &amp; 200+ TESTS</text>
+  <text x="628" y="164" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">SQL · Mongo · Redis</text>
+  <text x="628" y="196" fill="#94A3B8" font-family="monospace" font-size="11">• SQL Temporal Audit Tables</text>
+  <text x="628" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• MongoDB via RabbitMQ</text>
+  <text x="628" y="244" fill="#94A3B8" font-family="monospace" font-size="11">• HybridCache + Redis</text>
+  <text x="628" y="268" fill="#94A3B8" font-family="monospace" font-size="11">• xUnit + NSubstitute</text>
+
+  <text x="44" y="380" fill="#64748B" font-family="monospace" font-size="12">ASP.NET CORE 9 · .NET ASPIRE · WOLVERINE · OPENIDDICT · YARP · 200+ TEST CASES</text>
+</svg>

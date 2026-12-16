@@ -1,0 +1,68 @@
+:root {
+  /* Dark Theme — Midnight Cobalt & Electric Cyan (.NET Systems Palette) */
+  --bg-obsidian: #070b14;
+  --bg-surface: #0e1525;
+  --bg-elevated: #152036;
+  --bg-glass: rgba(14, 21, 37, 0.8);
+  --grid-line: rgba(56, 189, 248, 0.045);
+
+  --ink-primary: #f1f5f9;
+  --ink-secondary: #94a3b8;
+  --ink-muted: #64748b;
+
+  --copper: #38bdf8;
+  --copper-bright: #7dd3fc;
+  --copper-glow: rgba(56, 189, 248, 0.24);
+  --copper-soft: rgba(56, 189, 248, 0.12);
+  --amber: #818cf8;
+  --emerald: #10b981;
+
+  --border-hairline: rgba(148, 163, 184, 0.14);
+  --border-strong: rgba(148, 163, 184, 0.28);
+  --border-copper: rgba(56, 189, 248, 0.45);
+  --btn-primary-ink: #070b14;
+
+  /* Typography */
+  --font-serif: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Radii */
+  --container-max: 1240px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+[data-theme='light'] {
+  /* Light Theme — Crisp Alabaster Slate & Deep Azure */
+  --bg-obsidian: #f6f8fc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #eaf0f8;
+  --bg-glass: rgba(246, 248, 252, 0.86);
+  --grid-line: rgba(15, 23, 42, 0.045);
+
+  --ink-primary: #0f172a;
+  --ink-secondary: #475569;
+  --ink-muted: #64748b;
+
+  --copper: #0284c7;
+  --copper-bright: #0369a1;
+  --copper-glow: rgba(2, 132, 199, 0.16);
+  --copper-soft: rgba(2, 132, 199, 0.09);
+  --amber: #4f46e5;
+  --emerald: #059669;
+
+  --border-hairline: rgba(15, 23, 42, 0.1);
+  --border-strong: rgba(15, 23, 42, 0.22);
+  --border-copper: rgba(2, 132, 199, 0.38);
+  --btn-primary-ink: #ffffff;
+}
+
+[dir='rtl'] {
+  --font-serif: 'Cairo', 'Space Grotesk', sans-serif;
+  --font-sans: 'Cairo', 'Inter', sans-serif;
+}
