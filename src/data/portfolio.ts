@@ -164,7 +164,7 @@ export const portfolio = {
   ] as readonly ExperienceItem[],
   projects: [
     {
-      id: 'yumed-platform',
+      id: 'healthcare-saas',
       name: 'Enterprise Healthcare SaaS Platform',
       type: 'Flagship · Multi-Tenant Microservices (.NET)',
       category: 'backend',
@@ -221,11 +221,11 @@ export const portfolio = {
       ],
       accentColor: '#38BDF8',
       iconBg: '#0E1525',
-      iconText: 'YM',
-      banner: 'images/projects/yumed-platform.svg',
+      iconText: 'HS',
+      banner: 'images/projects/healthcare-saas.svg',
     },
     {
-      id: 'yumed-mobile-be',
+      id: 'mobile-backend',
       name: 'Healthcare Patient Mobile Backend (.NET 10)',
       type: 'Backend · Hexagonal API & Worker',
       category: 'backend',
@@ -282,10 +282,10 @@ export const portfolio = {
       accentColor: '#818CF8',
       iconBg: '#121830',
       iconText: 'MB',
-      banner: 'images/projects/yumed-mobile-be.svg',
+      banner: 'images/projects/mobile-backend.svg',
     },
     {
-      id: 'yumed-mobile-app',
+      id: 'patient-mobile-app',
       name: 'Healthcare Patient Mobile App',
       type: 'Mobile · Flutter Clean Architecture',
       category: 'mobile',
@@ -335,8 +335,8 @@ export const portfolio = {
       ],
       accentColor: '#10B981',
       iconBg: '#0D211D',
-      iconText: 'YA',
-      banner: 'images/projects/yumed-mobile-app.svg',
+      iconText: 'MA',
+      banner: 'images/projects/patient-mobile-app.svg',
     },
     {
       id: 'customer-management',

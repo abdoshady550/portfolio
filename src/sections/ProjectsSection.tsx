@@ -63,7 +63,7 @@ export function ProjectsSection() {
         <motion.div layout className="projects-grid">
           <AnimatePresence mode="popLayout">
             {visibleProjects.map((project, index) => {
-              const isFlagship = index === 0 && project.id === 'yumed-platform';
+              const isFlagship = index === 0 && project.id === 'healthcare-saas';
               return (
                 <motion.div
                   key={project.id}
