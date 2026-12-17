@@ -66,5 +66,5 @@
   <text x="630" y="348" fill="#94A3B8" font-family="monospace" font-size="11">• Prometheus · Loki · Tempo</text>
 
   <!-- Bottom stat bar -->
-  <text x="36" y="426" fill="#64748B" font-family="monospace" font-size="12">800+ COMMITS · 7+ MICROSERVICES · .NET · POSTGRESQL · RABBITMQ · OPENTELEMETRY</text>
+  <text x="36" y="426" fill="#64748B" font-family="monospace" font-size="12">MULTI-TENANT · 7+ MICROSERVICES · .NET · POSTGRESQL · RABBITMQ · OPENTELEMETRY</text>
 </svg>

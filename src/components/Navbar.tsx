@@ -3,11 +3,10 @@ import { ArrowUpRight, Languages, Menu, Moon, Sun, X } from 'lucide-react';
 import { portfolio } from '../data/portfolio';
 import { UI_COPY } from '../data/i18n';
 import { usePreferences } from '../context/PreferencesContext';
-import { assetUrl } from '../utils/assets';
 
 export function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const { lang, theme, toggleLang, toggleTheme } = usePreferences();
+  const { lang, theme, toggleLang, toggleTheme, openResume } = usePreferences();
   const copy = UI_COPY[lang];
 
   return (
@@ -46,14 +45,13 @@ export function Navbar() {
             {theme === 'dark' ? <Sun size={15} /> : <Moon size={15} />}
           </button>
 
-          <a
-            href={assetUrl(portfolio.hero.cvUrl)}
-            target="_blank"
-            rel="noreferrer"
+          <button
+            type="button"
+            onClick={openResume}
             className="btn btn-secondary btn-sm"
           >
             {copy.resume} <ArrowUpRight size={15} />
-          </a>
+          </button>
           <a href="#contact" className="btn btn-primary btn-sm">
             {copy.letsTalk}
           </a>
@@ -90,15 +88,16 @@ export function Navbar() {
             <span>{theme === 'dark' ? 'Light' : 'Dark'}</span>
           </button>
         </div>
-        <a
-          href={assetUrl(portfolio.hero.cvUrl)}
-          target="_blank"
-          rel="noreferrer"
+        <button
+          type="button"
           className="btn btn-secondary btn-sm"
-          onClick={() => setMenuOpen(false)}
+          onClick={() => {
+            setMenuOpen(false);
+            openResume();
+          }}
         >
           {copy.resume} <ArrowUpRight size={15} />
-        </a>
+        </button>
       </nav>
     </header>
   );

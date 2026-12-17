@@ -37,9 +37,10 @@ export const portfolio = {
     headlineLine2: '& mobile platforms.',
     intro:
       'Software Engineer & .NET Backend Developer architecting multi-tenant ASP.NET Core microservices, transactional outbox pipelines, zero-allocation OpenTelemetry observability, and Clean Architecture Flutter apps.',
-    cvUrl: 'Abdelrahman_Shady_Resume.docx',
+    cvUrl: 'Abdelrahman_Shady_Resume.pdf',
+    cvDocxUrl: 'Abdelrahman_Shady_Resume.docx',
     metrics: [
-      { value: '970+', label: 'Production Commits at Meccano' },
+      { value: '6+', label: 'Production & Enterprise Systems' },
       { value: '7+', label: 'Enterprise Healthcare Microservices' },
       { value: '200+', label: 'Automated Unit & Integration Tests' },
     ],
@@ -130,7 +131,7 @@ export const portfolio = {
       description:
         'Core backend engineer on the YuMed multi-tenant healthcare SaaS platform and lead engineer for the YuMed Patient Mobile Backend (.NET 10) and Flutter v2.0 mobile platform.',
       highlights: [
-        'Authored 800+ commits across YuMed Enterprise microservices (Booking, Patient, Catalog, Identity, EMR, Notification, Common), shipping the full /integration/v1 mobile gateway with tenant resolution, idempotency, rate limiting, and EN/AR RFC-7807 error contracts.',
+        'Engineered core services across YuMed Enterprise microservices (Booking, Patient, Catalog, Identity, EMR, Notification, Common), shipping the full /integration/v1 mobile gateway with tenant resolution, idempotency, rate limiting, and EN/AR RFC-7807 error contracts.',
         'Engineered a Transactional Outbox pipeline for appointment lifecycle events with kill-switch gating, fail-closed mobile clinic checks, capped exponential back-off, and parked-row recovery.',
         'Unified zero-allocation OpenTelemetry IServiceMetrics across all services (eliminating hot-path heap array and closure allocations) and hardened Kubernetes-safe EF Core migration CLI jobs.',
         'Architected and delivered YuMed Mobile Backend (.NET 10, EF Core 10, PostgreSQL, Wolverine AOT, RabbitMQ, .NET Aspire, FCM, Testcontainers) and shipped v2.0 of the Flutter patient app (13 feature modules, BLoC, biometric vault).',
@@ -172,10 +173,10 @@ export const portfolio = {
       description:
         'Enterprise multi-tenant healthcare SaaS backend powering clinics across Booking, Patient, EMR, Catalog, Identity, Notification, Media, and OCR microservices with YARP Gateway and full OpenTelemetry observability.',
       story:
-        'Delivered 800+ commits spanning the entire Mobile Integration Platform (INT-01 to INT-09), transactional appointment event outbox, zero-allocation telemetry metrics, and Booking/EMR service boundary migrations.',
+        'Engineered the entire Mobile Integration Platform (INT-01 to INT-09), transactional appointment event outbox, zero-allocation telemetry metrics, and Booking/EMR service boundary migrations.',
       role: 'Core Backend Engineer (.NET)',
       metrics: [
-        { value: '800+', label: 'Production Commits' },
+        { value: 'Multi-Tenant', label: 'Healthcare SaaS' },
         { value: '7+ APIs', label: 'Microservices' },
         { value: '0-Alloc', label: 'OTel Metrics Hot Path' },
       ],
@@ -237,7 +238,7 @@ export const portfolio = {
       role: 'Lead Backend Engineer (.NET 10)',
       metrics: [
         { value: '.NET 10', label: 'API + Worker Hosts' },
-        { value: '171', label: 'Commits Shipped' },
+        { value: 'Hexagonal', label: 'Ports & Adapters' },
         { value: '0 Roslyn', label: 'AOT Docker Images' },
       ],
       challenges: [

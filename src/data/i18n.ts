@@ -7,7 +7,11 @@ export const UI_COPY = {
     resume: 'Resume',
     letsTalk: "Let's Talk",
     exploreWork: 'Explore Case Studies',
-    downloadCv: 'Download CV',
+    downloadCv: 'Preview CV',
+    resumePreviewTitle: 'Resume Preview',
+    openNewTab: 'Open in New Tab',
+    downloadPdf: 'Download PDF',
+    downloadDocx: 'DOCX',
     workLabel: 'Selected Case Studies',
     workTitle: 'Production systems & engineering challenges',
     workSubtitle:
@@ -71,7 +75,11 @@ export const UI_COPY = {
     resume: 'السيرة الذاتية',
     letsTalk: 'تواصل معي',
     exploreWork: 'استعرض دراسة المشاريع',
-    downloadCv: 'تحميل السيرة الذاتية',
+    downloadCv: 'معاينة السيرة الذاتية',
+    resumePreviewTitle: 'معاينة السيرة الذاتية',
+    openNewTab: 'فتح في تبويب جديد',
+    downloadPdf: 'تحميل PDF',
+    downloadDocx: 'DOCX',
     workLabel: 'دراسات حالة ومشاريع',
     workTitle: 'أنظمة إنتاجية وتحديات هندسية',
     workSubtitle:
@@ -137,7 +145,7 @@ export function getHeroCopy(lang: Language) {
     intro:
       'مهندس برمجيات ومطور باك إند .NET متخصص في بناء خدمات الميكروسيرفس متعددة المستأجرين بـ ASP.NET Core و PostgreSQL و RabbitMQ و OpenTelemetry، بالإضافة لتطوير تطبيقات Flutter.',
     metrics: [
-      { value: '+970', label: 'Commit إنتاجي في شركة Meccano' },
+      { value: '+6', label: 'أنظمة إنتاجية ومشاريع مؤسسية' },
       { value: '+7', label: 'خدمات ميكروسيرفس لمنصة YuMed الطبية' },
       { value: '+200', label: 'اختبار وحدة وتكامل مؤتمت' },
     ],

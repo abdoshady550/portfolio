@@ -6,8 +6,11 @@ export type ThemeMode = 'dark' | 'light';
 interface PreferencesContextValue {
   lang: Language;
   theme: ThemeMode;
+  resumeOpen: boolean;
   toggleLang: () => void;
   toggleTheme: () => void;
+  openResume: () => void;
+  closeResume: () => void;
 }
 
 const PreferencesContext = createContext<PreferencesContextValue | null>(null);
@@ -34,11 +37,17 @@ export function PreferencesProvider({ children }: { children: ReactNode }) {
     localStorage.setItem('portfolio_theme', theme);
   }, [theme]);
 
+  const [resumeOpen, setResumeOpen] = useState(false);
+
   const toggleLang = () => setLang((prev) => (prev === 'en' ? 'ar' : 'en'));
   const toggleTheme = () => setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
+  const openResume = () => setResumeOpen(true);
+  const closeResume = () => setResumeOpen(false);
 
   return (
-    <PreferencesContext.Provider value={{ lang, theme, toggleLang, toggleTheme }}>
+    <PreferencesContext.Provider
+      value={{ lang, theme, resumeOpen, toggleLang, toggleTheme, openResume, closeResume }}
+    >
       {children}
     </PreferencesContext.Provider>
   );

@@ -57,7 +57,7 @@ function AnimatedWords({
 }
 
 export function HeroSection() {
-  const { lang } = usePreferences();
+  const { lang, openResume } = usePreferences();
   const hero = getHeroCopy(lang);
   const copy = UI_COPY[lang];
   const { personal } = portfolio;
@@ -116,9 +116,7 @@ export function HeroSection() {
                 {copy.exploreWork} <ArrowDownRight size={17} />
               </MagneticButton>
               <MagneticButton
-                href={assetUrl(hero.cvUrl)}
-                target="_blank"
-                rel="noreferrer"
+                onClick={openResume}
                 className="btn btn-secondary"
               >
                 {copy.downloadCv} <ArrowUpRight size={17} />

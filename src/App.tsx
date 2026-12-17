@@ -9,6 +9,7 @@ import { ProjectsSection } from './sections/ProjectsSection';
 import { SkillsSection } from './sections/SkillsSection';
 import { AboutSection } from './sections/AboutSection';
 import { ContactSection } from './sections/ContactSection';
+import { ResumeModal } from './components/ResumeModal';
 
 export default function App() {
   return (
@@ -25,6 +26,7 @@ export default function App() {
         <AboutSection />
       </main>
       <ContactSection />
+      <ResumeModal />
     </PreferencesProvider>
   );
 }
