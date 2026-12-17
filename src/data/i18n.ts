@@ -146,7 +146,7 @@ export function getHeroCopy(lang: Language) {
       'مهندس برمجيات ومطور باك إند .NET متخصص في بناء خدمات الميكروسيرفس متعددة المستأجرين بـ ASP.NET Core و PostgreSQL و RabbitMQ و OpenTelemetry، بالإضافة لتطوير تطبيقات Flutter.',
     metrics: [
       { value: '+6', label: 'أنظمة إنتاجية ومشاريع مؤسسية' },
-      { value: '+7', label: 'خدمات ميكروسيرفس لمنصة YuMed الطبية' },
+      { value: '+7', label: 'خدمات ميكروسيرفس طبية' },
       { value: '+200', label: 'اختبار وحدة وتكامل مؤتمت' },
     ],
   };
@@ -158,7 +158,7 @@ export function getAboutCopy(lang: Language) {
     about: {
       ...portfolio.about,
       lead: 'أنا عبدالرحمن محمود شادي، خريج علوم حاسب (جامعة المنوفية)، متخصص في بناء أنظمة الباك إند الموزعة بـ .NET ومنصات الموبايل المتكاملة.',
-      body: 'في شركة Meccano، ساهمت في تطوير الخدمات الأساسية لمنصة YuMed الطبية (الحجوزات، بوابة التكامل، Transactional Outbox، وقياسات OpenTelemetry بدون استهلاك ذاكرة إضافي)، وقدت بناء باك إند الموبايل بـ .NET 10 وإطلاق الإصدار الثاني من تطبيق Flutter.',
+      body: 'في شركة Meccano، ساهمت في تطوير الخدمات الخلفية لمنصة طبية مؤسسية متعددة المستأجرين (بوابة التكامل، Transactional Outbox، وقياسات OpenTelemetry منخفضة الاستهلاك للذاكرة)، وقدت بناء باك إند الموبايل بـ .NET 10 والمشاركة في إطلاق تطبيق Flutter للمرضى.',
     },
     process: [
       {

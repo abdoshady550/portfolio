@@ -47,7 +47,7 @@ export const portfolio = {
   },
   about: {
     lead: "I'm Abdelrahman Mahmoud Shady, a Computer Science graduate (Menoufia University) focused on building production-grade distributed .NET systems and end-to-end mobile platforms.",
-    body: 'At Meccano, I engineered core microservices for the YuMed healthcare SaaS platform—spanning Booking, Patient Access, Mobile Integration Gateways, Transactional Outbox event pipelines, and zero-allocation OpenTelemetry metrics—and led the .NET 10 Mobile Backend and Flutter v2.0 Patient App from architecture to release.',
+    body: 'At Meccano, I engineered backend services for an enterprise multi-tenant healthcare SaaS platform—focusing on API gateway integration, transactional outbox messaging, and low-overhead OpenTelemetry observability—and led the delivery of a dedicated .NET 10 mobile backend and cross-platform Flutter patient application.',
     pillars: [
       {
         title: 'Distributed .NET Architecture',
@@ -129,12 +129,12 @@ export const portfolio = {
       dates: 'Feb 2026 — Present',
       location: 'Cairo, Egypt',
       description:
-        'Core backend engineer on the YuMed multi-tenant healthcare SaaS platform and lead engineer for the YuMed Patient Mobile Backend (.NET 10) and Flutter v2.0 mobile platform.',
+        'Core backend engineer contributing to an enterprise multi-tenant healthcare SaaS platform and leading the architecture and delivery of its dedicated .NET 10 mobile backend and Flutter patient application.',
       highlights: [
-        'Engineered core services across YuMed Enterprise microservices (Booking, Patient, Catalog, Identity, EMR, Notification, Common), shipping the full /integration/v1 mobile gateway with tenant resolution, idempotency, rate limiting, and EN/AR RFC-7807 error contracts.',
-        'Engineered a Transactional Outbox pipeline for appointment lifecycle events with kill-switch gating, fail-closed mobile clinic checks, capped exponential back-off, and parked-row recovery.',
-        'Unified zero-allocation OpenTelemetry IServiceMetrics across all services (eliminating hot-path heap array and closure allocations) and hardened Kubernetes-safe EF Core migration CLI jobs.',
-        'Architected and delivered YuMed Mobile Backend (.NET 10, EF Core 10, PostgreSQL, Wolverine AOT, RabbitMQ, .NET Aspire, FCM, Testcontainers) and shipped v2.0 of the Flutter patient app (13 feature modules, BLoC, biometric vault).',
+        'Engineered distributed backend services and a dedicated mobile integration gateway with tenant resolution, idempotency, rate limiting, and localized EN/AR RFC-7807 error contracts.',
+        'Implemented a Transactional Outbox pipeline for appointment lifecycle events with feature-flag gating, fail-closed eligibility checks, capped exponential back-off, and dead-letter recovery.',
+        'Standardized zero-allocation OpenTelemetry metrics across services to eliminate hot-path heap allocations, and hardened standalone automated database migration jobs.',
+        'Architected and delivered the dedicated .NET 10 mobile backend (API + background worker, EF Core, PostgreSQL, Wolverine CQRS, RabbitMQ, .NET Aspire, FCM, Testcontainers) and contributed to the v2.0 Flutter patient app.',
       ],
     },
     {
@@ -165,39 +165,39 @@ export const portfolio = {
   projects: [
     {
       id: 'yumed-platform',
-      name: 'YuMed Enterprise Healthcare Platform',
+      name: 'Enterprise Healthcare SaaS Platform',
       type: 'Flagship · Multi-Tenant Microservices (.NET)',
       category: 'backend',
       year: '2026',
       featured: true,
       description:
-        'Enterprise multi-tenant healthcare SaaS backend powering clinics across Booking, Patient, EMR, Catalog, Identity, Notification, Media, and OCR microservices with YARP Gateway and full OpenTelemetry observability.',
+        'Enterprise multi-tenant healthcare SaaS backend built on distributed ASP.NET Core microservices, supporting clinic operations, scheduling, patient workflows, API gateway routing, and full OpenTelemetry observability. (Internal architecture details generalized under NDA.)',
       story:
-        'Engineered the entire Mobile Integration Platform (INT-01 to INT-09), transactional appointment event outbox, zero-allocation telemetry metrics, and Booking/EMR service boundary migrations.',
-      role: 'Core Backend Engineer (.NET)',
+        'Contributed across core scheduling and integration capabilities—delivering a secure external integration gateway, transactional event outbox, zero-allocation telemetry metrics, and safe schema migration workflows.',
+      role: 'Core Backend Engineer (.NET) · Meccano',
       metrics: [
         { value: 'Multi-Tenant', label: 'Healthcare SaaS' },
-        { value: '7+ APIs', label: 'Microservices' },
+        { value: 'Microservices', label: 'Distributed .NET' },
         { value: '0-Alloc', label: 'OTel Metrics Hot Path' },
       ],
       challenges: [
         {
           challenge:
-            'Hot-path metric recordings allocated params arrays and closure delegates on every multi-tag call (login, booking, SMS) and multi-module hosts overwrote ServiceMetricsOptions.',
+            'High-frequency multi-tag metric recordings caused unnecessary heap array and closure delegate allocations on hot paths, and repeated module registrations risked overwriting telemetry options.',
           solution:
-            'Engineered zero-allocation struct-based 1-tag & 2-tag IServiceMetrics overloads using static state-tuple lambdas and added DI registration guards to preserve primary host meter options.',
+            'Engineered zero-allocation struct-based metric overloads using static state-tuple lambdas and added DI registration guards to preserve primary host configuration.',
         },
         {
           challenge:
-            'Clinic appointment state transitions (check-in, cancel, revert, dismiss) needed guaranteed async delivery to the mobile platform without leaking ineligible clinic data.',
+            'Appointment lifecycle transitions required guaranteed asynchronous delivery to downstream mobile systems without exposing ineligible tenant data.',
           solution:
-            'Built a Transactional Outbox pipeline with atomic emission, fail-closed mobile-clinic eligibility checks at dispatch time, kill-switch gating, capped exponential back-off, and parked-row handling.',
+            'Built a Transactional Outbox pipeline with atomic event emission, fail-closed eligibility verification at dispatch time, feature-flag gating, capped exponential back-off, and recovery handling.',
         },
         {
           challenge:
-            'Exposing multi-tenant clinic APIs safely to external mobile backends required strict isolation, brute-force protection, and bilingual error contracts.',
+            'Exposing multi-tenant backend APIs safely to external mobile clients required strict tenant isolation, abuse protection, and consistent bilingual error contracts.',
           solution:
-            'Implemented YARP /integration/v1 routing, a mobile-enabled tenant directory & resolver, per-IP fixed-window rate limits (600/300/30 RPM), idempotency filters, atomic OTP attempt counters, and EN/AR RFC-7807 errors.',
+            'Implemented gateway-level routing, tenant directory resolution, per-IP fixed-window rate limiting, idempotency filters, atomic OTP attempt verification, and localized EN/AR RFC-7807 errors.',
         },
       ],
       tech: [
@@ -210,14 +210,14 @@ export const portfolio = {
         'OpenTelemetry',
         'Prometheus & Grafana',
         'NBomber',
-        'Docker & K8s Jobs',
+        'Docker & Kubernetes',
       ],
       features: [
-        'Full /integration/v1 gateway with tenant resolver, idempotency filter, kill switches, and localized EN/AR RFC-7807 errors',
-        'Transactional Outbox for appointment lifecycle events with fail-closed mobile eligibility checks and capped exponential back-off',
-        'Unified zero-allocation IServiceMetrics across Booking, Identity, Patient, Catalog, Notification, and Media',
-        'Patient-visible clinical results endpoints and atomic OTP-verified patient access & registration workflows',
-        'Kubernetes-safe standalone EF Core migrate CLI jobs and DataProtection-encrypted secret configuration',
+        'Dedicated integration gateway layer with tenant resolution, idempotency enforcement, feature flags, and localized EN/AR RFC-7807 error contracts',
+        'Transactional Outbox for appointment lifecycle events with fail-closed eligibility checks and capped exponential back-off',
+        'Unified zero-allocation OpenTelemetry metrics pipeline across distributed services with Prometheus & Grafana dashboards',
+        'OTP-verified patient access, registration, and secure clinical-results delivery workflows',
+        'Container-safe standalone EF Core migration jobs and encrypted configuration handling',
       ],
       accentColor: '#38BDF8',
       iconBg: '#0E1525',
@@ -226,39 +226,39 @@ export const portfolio = {
     },
     {
       id: 'yumed-mobile-be',
-      name: 'YuMed Mobile Backend (.NET 10)',
+      name: 'Healthcare Patient Mobile Backend (.NET 10)',
       type: 'Backend · Hexagonal API & Worker',
       category: 'backend',
       year: '2026',
       featured: true,
       description:
-        'Dedicated patient-facing .NET 10 backend (API + Worker hosts) managing phone + OTP accounts, multi-device security, clinic discovery, slot holds, cross-clinic appointments, Health Profile, and FCM push notifications.',
+        'Dedicated patient-facing .NET 10 backend (API + background worker) managing OTP authentication, multi-device security, provider discovery, slot holds, cross-clinic appointments, health profiles, and push notifications. (Details generalized under NDA.)',
       story:
-        'Architected from scratch as an independent monorepo service using Ports & Adapters (Hexagonal Architecture), Wolverine CQRS with build-time AOT codegen, .NET Aspire orchestration, and Testcontainers.',
-      role: 'Lead Backend Engineer (.NET 10)',
+        'Architected from scratch as an independent service using Hexagonal Architecture (Ports & Adapters), Wolverine CQRS with build-time AOT code generation, .NET Aspire orchestration, and Testcontainers.',
+      role: 'Lead Backend Engineer (.NET 10) · Meccano',
       metrics: [
         { value: '.NET 10', label: 'API + Worker Hosts' },
         { value: 'Hexagonal', label: 'Ports & Adapters' },
-        { value: '0 Roslyn', label: 'AOT Docker Images' },
+        { value: 'AOT', label: 'Lean Docker Images' },
       ],
       challenges: [
         {
           challenge:
-            'Mobile app development and automated testing could not be blocked by live multi-tenant clinic backend availability.',
+            'Mobile development and automated testing needed to stay decoupled from live upstream multi-tenant clinic backend availability.',
           solution:
-            'Designed strict Ports & Adapters with pluggable Fake (in-memory world) and Http (resilient YuMed gateway) adapters, enforced by a production startup guard that refuses Fake mode.',
+            'Designed strict Ports & Adapters with pluggable in-memory test and resilient HTTP production adapters, enforced by a startup configuration guard in production.',
         },
         {
           challenge:
-            'Runtime Roslyn compilation in Wolverine increased container image size, memory footprint, and cold-start latency.',
+            'Runtime code compilation increased container image size, memory footprint, and cold-start latency.',
           solution:
-            'Configured build-time Wolverine codegen write with RuntimeCompilation=false and automated Docker build checks failing if any Roslyn or EF design-time DLL enters the release image.',
+            'Configured build-time Wolverine code generation and automated Docker build checks to strip compiler and design-time dependencies from release images.',
         },
         {
           challenge:
-            'Preventing double-bookings, duplicate mutations, and cross-account data leaks across linked family profiles.',
+            'Preventing double-bookings, duplicate mutations, and cross-account data access across linked family profiles.',
           solution:
-            'Implemented slot holds with background expiry cleanup, idempotency middleware, per-account server-verified identity linking, and PostgreSQL + RabbitMQ Testcontainers integration suites.',
+            'Implemented temporary slot holds with background expiry cleanup, idempotency middleware, server-verified identity linking, and PostgreSQL + RabbitMQ Testcontainers integration suites.',
         },
       ],
       tech: [
@@ -274,10 +274,10 @@ export const portfolio = {
         'NUnit & NBomber',
       ],
       features: [
-        'Dual-host architecture: YuMed.Mobile.Api (/v1) and YuMed.Mobile.Worker (RabbitMQ events, FCM push, hold cleanup)',
-        'Phone + OTP authentication, server-checked identity verification, and multi-device session security',
-        'Clinic directory, slot search, booking holds & safeguards, cross-clinic appointments, Family & Health Profile APIs',
-        'Full observability stack (OpenTelemetry, Serilog, Prometheus, Grafana, Loki, Tempo) and -warnaserror quality gates',
+        'Dual-host architecture separating the public API from asynchronous background workers (event processing, push notifications, cleanup)',
+        'Phone + OTP authentication, server-verified identity checks, and multi-device session security',
+        'Provider directory, slot search, booking holds & safeguards, cross-clinic appointments, and family/health profile APIs',
+        'Full observability stack (OpenTelemetry, Serilog, Prometheus, Grafana, Loki, Tempo) and strict compiler/analyzer quality gates',
       ],
       accentColor: '#818CF8',
       iconBg: '#121830',
@@ -286,19 +286,19 @@ export const portfolio = {
     },
     {
       id: 'yumed-mobile-app',
-      name: 'YuMed Patient Mobile App (v2.0)',
+      name: 'Healthcare Patient Mobile App',
       type: 'Mobile · Flutter Clean Architecture',
       category: 'mobile',
       year: '2026',
       featured: true,
       description:
-        'Cross-platform Flutter v2.0 patient application featuring clinic search, appointment booking, Health Profile, PDF medical reports, Family accounts, Yume AI assistant, biometric vault security, and EN/AR localization.',
+        'Cross-platform Flutter patient application featuring provider search, appointment booking, health profiles, PDF report viewing, family account management, biometric security, reminders, and full EN/AR localization. (Details generalized under NDA.)',
       story:
-        'Delivered v2.0 end-to-end across 13 modular Clean Architecture features with flutter_bloc, fpdart functional error handling, custom biometric vault package, and automated navigation/flow test suites.',
-      role: 'Full-Stack & Flutter Engineer',
+        'Delivered end-to-end across modular Clean Architecture features with flutter_bloc, fpdart functional error handling, biometric secure storage, and automated navigation/flow test suites.',
+      role: 'Full-Stack & Flutter Engineer · Meccano',
       metrics: [
-        { value: '13', label: 'Feature Modules' },
-        { value: 'v2.0', label: 'Full UI & Flow Release' },
+        { value: 'Modular', label: 'Clean Architecture' },
+        { value: 'v2.0', label: 'UI & Flow Release' },
         { value: 'EN / AR', label: 'RTL Localized' },
       ],
       challenges: [
@@ -306,13 +306,13 @@ export const portfolio = {
           challenge:
             'Protecting sensitive patient health records and session tokens across multiple devices while keeping login frictionless.',
           solution:
-            'Integrated a dedicated yumed_biometric_vault package with flutter_secure_storage, server-checked identity verification, and an active-devices security management screen.',
+            'Integrated a dedicated biometric vault module with secure local storage, server-checked identity verification, and active-device session controls.',
         },
         {
           challenge:
-            'Maintaining predictable state and reliable navigation across 13 interconnected healthcare flows (booking, family switching, health cards, reminders).',
+            'Maintaining predictable state and reliable navigation across interconnected healthcare workflows (booking, family switching, health profiles, reminders).',
           solution:
-            'Enforced Feature-First Clean Architecture (data/domain/presentation) with flutter_bloc, Freezed immutable models, fpdart Either error handling, GoRouter, and bloc_test + integration_test suites.',
+            'Enforced Feature-First Clean Architecture (data/domain/presentation) with flutter_bloc, Freezed immutable models, fpdart Either error handling, GoRouter, and automated unit + flow tests.',
         },
       ],
       tech: [
@@ -323,15 +323,15 @@ export const portfolio = {
         'GetIt & Injectable',
         'fpdart',
         'FCM & Local Notifications',
-        'Biometric Vault',
-        'pdfrx',
+        'Biometric Security',
+        'PDF Viewer',
         'bloc_test & mocktail',
       ],
       features: [
-        '13 modular features: Auth, Onboarding, Home, Booking, Appointments, Health Profile, Family, Yume Assistant, Reminders, Payments, Notifications, Profile, Contact',
-        'Native PDF report viewer (pdfrx), timezone-aware medication reminders, and Firebase Cloud Messaging push alerts',
-        'Phone-first tablet responsive framing, connectivity awareness, and dedicated demo flavor for stakeholder showcases',
-        'Verified with very_good_analysis, bloc_test unit suites, and end-to-end navigation flow tests',
+        'Modular patient workflows covering authentication, onboarding, appointment booking, health profiles, family accounts, reminders, and notifications',
+        'In-app PDF document viewing, timezone-aware local reminders, and Firebase Cloud Messaging push alerts',
+        'Responsive phone-first layout support for tablets and connectivity-aware error handling',
+        'Verified with strict Dart linting, bloc_test unit suites, and automated navigation flow tests',
       ],
       accentColor: '#10B981',
       iconBg: '#0D211D',

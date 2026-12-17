@@ -1,38 +1,31 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" fill="none">
   <rect width="900" height="420" fill="#080D18"/>
-  <g opacity="0.1" stroke="#38BDF8" stroke-width="1">
+  <g opacity="0.1" stroke="#818CF8" stroke-width="1">
     <path d="M0 84 H900 M0 168 H900 M0 252 H900 M0 336 H900 M180 0 V420 M360 0 V420 M540 0 V420 M720 0 V420"/>
   </g>
-  <rect x="34" y="28" width="275" height="28" rx="14" fill="#0E1525" stroke="#38BDF8" stroke-opacity="0.5"/>
-  <text x="52" y="46" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">.NET 10 · HEXAGONAL MOBILE BACKEND</text>
+  <rect x="44" y="36" width="320" height="28" rx="14" fill="#0E1525" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="62" y="54" fill="#818CF8" font-family="monospace" font-size="11" font-weight="700">.NET 10 · HEXAGONAL · NDA-SAFE</text>
 
-  <rect x="44" y="108" width="230" height="195" rx="14" fill="#111A2E" stroke="#38BDF8" stroke-width="1.6"/>
-  <text x="64" y="140" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">API HOST (/v1)</text>
-  <text x="64" y="168" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">YuMed.Mobile.Api</text>
-  <text x="64" y="198" fill="#94A3B8" font-family="monospace" font-size="11">• Phone + OTP Auth</text>
-  <text x="64" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• Slot Holds &amp; Booking</text>
-  <text x="64" y="242" fill="#94A3B8" font-family="monospace" font-size="11">• Family &amp; Health Profile</text>
-  <text x="64" y="264" fill="#94A3B8" font-family="monospace" font-size="11">• Wolverine AOT Codegen</text>
+  <text x="44" y="118" fill="#F8FAFC" font-family="sans-serif" font-size="28" font-weight="700">Patient Mobile Backend Platform</text>
+  <text x="44" y="148" fill="#94A3B8" font-family="sans-serif" font-size="14.5">Decoupled API and background worker architecture powered by .NET 10 and CQRS.</text>
 
-  <path d="M274 205 H336" stroke="#38BDF8" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="44" y="190" width="250" height="150" rx="14" fill="#111A2E" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <text x="64" y="224" fill="#38BDF8" font-family="monospace" font-size="11" font-weight="700">API &amp; AUTH</text>
+  <text x="64" y="254" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Clean Domain APIs</text>
+  <text x="64" y="282" fill="#94A3B8" font-family="monospace" font-size="11">• OTP &amp; Session Security</text>
+  <text x="64" y="304" fill="#94A3B8" font-family="monospace" font-size="11">• Booking &amp; Identity Linking</text>
 
-  <rect x="336" y="108" width="230" height="195" rx="14" fill="#111A2E" stroke="#818CF8" stroke-width="1.6"/>
-  <text x="356" y="140" fill="#818CF8" font-family="monospace" font-size="11" font-weight="700">WORKER HOST</text>
-  <text x="356" y="168" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">YuMed.Mobile.Worker</text>
-  <text x="356" y="198" fill="#94A3B8" font-family="monospace" font-size="11">• RabbitMQ Event Consumer</text>
-  <text x="356" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• Firebase FCM Push</text>
-  <text x="356" y="242" fill="#94A3B8" font-family="monospace" font-size="11">• Hold Expiry &amp; Cleanup</text>
-  <text x="356" y="264" fill="#94A3B8" font-family="monospace" font-size="11">• Zero-Roslyn Docker</text>
+  <rect x="325" y="190" width="250" height="150" rx="14" fill="#111A2E" stroke="#818CF8" stroke-opacity="0.5"/>
+  <text x="345" y="224" fill="#818CF8" font-family="monospace" font-size="11" font-weight="700">ASYNC WORKER</text>
+  <text x="345" y="254" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Event Processing</text>
+  <text x="345" y="282" fill="#94A3B8" font-family="monospace" font-size="11">• RabbitMQ Consumers</text>
+  <text x="345" y="304" fill="#94A3B8" font-family="monospace" font-size="11">• Push Notifications (FCM)</text>
 
-  <path d="M566 205 H628" stroke="#10B981" stroke-width="2" stroke-dasharray="5 4"/>
+  <rect x="606" y="190" width="250" height="150" rx="14" fill="#111A2E" stroke="#10B981" stroke-opacity="0.5"/>
+  <text x="626" y="224" fill="#10B981" font-family="monospace" font-size="11" font-weight="700">PERFORMANCE &amp; QA</text>
+  <text x="626" y="254" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Production Hardened</text>
+  <text x="626" y="282" fill="#94A3B8" font-family="monospace" font-size="11">• AOT-Compiled Containers</text>
+  <text x="626" y="304" fill="#94A3B8" font-family="monospace" font-size="11">• Testcontainers &amp; NBomber</text>
 
-  <rect x="628" y="108" width="228" height="195" rx="14" fill="#111A2E" stroke="#10B981" stroke-width="1.6"/>
-  <text x="648" y="140" fill="#10B981" font-family="monospace" font-size="11" font-weight="700">PORTS &amp; ADAPTERS</text>
-  <text x="648" y="168" fill="#F8FAFC" font-family="sans-serif" font-size="15" font-weight="700">Fake / Http Integration</text>
-  <text x="648" y="198" fill="#94A3B8" font-family="monospace" font-size="11">• EF Core 10 + PostgreSQL</text>
-  <text x="648" y="220" fill="#94A3B8" font-family="monospace" font-size="11">• .NET Aspire AppHost</text>
-  <text x="648" y="242" fill="#94A3B8" font-family="monospace" font-size="11">• Testcontainers + NUnit</text>
-  <text x="648" y="264" fill="#94A3B8" font-family="monospace" font-size="11">• NBomber Load Tests</text>
-
-  <text x="44" y="380" fill="#64748B" font-family="monospace" font-size="12">LEAD BACKEND ENGINEER · HEXAGONAL · .NET 10 · WOLVERINE · ASPIRE · POSTGRESQL</text>
+  <text x="44" y="384" fill="#64748B" font-family="monospace" font-size="11.5">.NET 10 · EF CORE · POSTGRESQL · WOLVERINE · ASPIRE · RABBITMQ · OPENTELEMETRY</text>
 </svg>
